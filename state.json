@@ -143,10 +143,6 @@
     "name": "Microsoft Edge",
     "url": "https://testflight.apple.com/join/JkU2rh21"
   },
-  "eHAKJBtM": {
-    "name": "Microsoft Office",
-    "url": "https://testflight.apple.com/join/eHAKJBtM"
-  },
   "yhIhAvjp": {
     "name": "Microsoft SwiftKey Keyboard",
     "url": "https://testflight.apple.com/join/yhIhAvjp"
@@ -170,10 +166,6 @@
   "ASrCFVHB": {
     "name": "Opera Touch web browser",
     "url": "https://testflight.apple.com/join/ASrCFVHB"
-  },
-  "Oktj0iKv": {
-    "name": "ownCloud",
-    "url": "https://testflight.apple.com/join/Oktj0iKv"
   },
   "fMeg6C4A": {
     "name": "Parcel - Delivery Tracking",
@@ -234,6 +226,10 @@
   "qsfCtbEy": {
     "name": "Spendee Budget Money Tracker",
     "url": "https://testflight.apple.com/join/qsfCtbEy"
+  },
+  "7lt2tesn": {
+    "name": "Spotify: Music and Podcasts",
+    "url": "https://testflight.apple.com/join/7lt2tesn"
   },
   "Ecz0xXvf": {
     "name": "StarPlayrX",
@@ -347,6 +343,10 @@
     "name": "Readwise Reader beta",
     "url": "https://testflight.apple.com/join/NSeQo22d"
   },
+  "KNyadcIZ": {
+    "name": "Microsoft Loop beta",
+    "url": "https://testflight.apple.com/join/KNyadcIZ"
+  },
   "QvKyRJ8x": {
     "name": "Meditation Timer Zenzitizer",
     "url": "https://testflight.apple.com/join/QvKyRJ8x"
@@ -451,10 +451,6 @@
     "name": "滴答清单 TickTick",
     "url": "https://testflight.apple.com/join/vWQPDFQU"
   },
-  "TX83Mn7J": {
-    "name": "知乎",
-    "url": "https://testflight.apple.com/join/TX83Mn7J"
-  },
   "mOxZm1dD": {
     "name": "我的世界-网易",
     "url": "https://testflight.apple.com/join/mOxZm1dD"
@@ -462,10 +458,6 @@
   "6cnKUyZ8": {
     "name": "酷狗音乐",
     "url": "https://testflight.apple.com/join/6cnKUyZ8"
-  },
-  "IOgbaxds": {
-    "name": "酷狗概念版",
-    "url": "https://testflight.apple.com/join/IOgbaxds"
   },
   "mAE3jS7i": {
     "name": "豆包",
@@ -502,14 +494,6 @@
   "YthnpWFf": {
     "name": "豆包",
     "url": "https://testflight.apple.com/join/YthnpWFf"
-  },
-  "TX6YlL2B": {
-    "name": "迅雷浏览器",
-    "url": "https://testflight.apple.com/join/TX6YlL2B"
-  },
-  "DdscKm1S": {
-    "name": "酷狗概念版",
-    "url": "https://testflight.apple.com/join/DdscKm1S"
   },
   "RDuRYxRE": {
     "name": "优酷视频HD",
@@ -651,6 +635,14 @@
     "name": "腾讯自选股-在线炒股票证券交易",
     "url": "https://testflight.apple.com/join/7tPfWALw"
   },
+  "i6TcrR2L": {
+    "name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
+    "url": "https://testflight.apple.com/join/i6TcrR2L"
+  },
+  "N1MkckuA": {
+    "name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
+    "url": "https://testflight.apple.com/join/N1MkckuA"
+  },
   "nRiAaxNf": {
     "name": "翼支付",
     "url": "https://testflight.apple.com/join/nRiAaxNf"
@@ -674,10 +666,6 @@
   "jDWeCxGu": {
     "name": "得物 - 得到美好事物",
     "url": "https://testflight.apple.com/join/jDWeCxGu"
-  },
-  "XkGKTA71": {
-    "name": "小红书 – 世界杯直播",
-    "url": "https://testflight.apple.com/join/XkGKTA71"
   },
   "wAYQpuS6": {
     "name": "唱吧",
@@ -762,10 +750,6 @@
   "HSptQN3h": {
     "name": "Meow - Smart VPN",
     "url": "https://testflight.apple.com/join/HSptQN3h"
-  },
-  "YjeGMQBA": {
-    "name": "Orca IDE",
-    "url": "https://testflight.apple.com/join/YjeGMQBA"
   },
   "ypzb4Npw": {
     "name": "FaithVoice",
@@ -899,10 +883,6 @@
     "name": "Bulletide: Pantry overrun",
     "url": "https://testflight.apple.com/join/EFmzFhWQ"
   },
-  "eCSAAcQF": {
-    "name": "Glimshelf",
-    "url": "https://testflight.apple.com/join/eCSAAcQF"
-  },
   "ze5Bhrkc": {
     "name": "Burden: Purchase Check",
     "url": "https://testflight.apple.com/join/ze5Bhrkc"
@@ -982,10 +962,6 @@
   "vkaCN44H": {
     "name": "Horde Control",
     "url": "https://testflight.apple.com/join/vkaCN44H"
-  },
-  "uc2u5VXe": {
-    "name": "Yap: Dictation &amp; Voice to Text",
-    "url": "https://testflight.apple.com/join/uc2u5VXe"
   },
   "mWfCau5D": {
     "name": "Larari",
@@ -1102,6 +1078,10 @@
   "75k7dhRt": {
     "name": "Lanewall: Merge Tower Defense",
     "url": "https://testflight.apple.com/join/75k7dhRt"
+  },
+  "aqwYxxbt": {
+    "name": "AtlasTracker Beta",
+    "url": "https://testflight.apple.com/join/aqwYxxbt"
   },
   "vkFytBaz": {
     "name": "Lily Money",
