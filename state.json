@@ -91,6 +91,10 @@
     "name": "FRITZ!App TV",
     "url": "https://testflight.apple.com/join/Zl2czQO2"
   },
+  "vbfCKamq": {
+    "name": "FRITZ!App WLAN",
+    "url": "https://testflight.apple.com/join/vbfCKamq"
+  },
   "tJu81Sch": {
     "name": "Gaming for Peace-GAP",
     "url": "https://testflight.apple.com/join/tJu81Sch"
@@ -423,13 +427,13 @@
     "name": "Me@Walmart",
     "url": "https://testflight.apple.com/join/bqo4smK7"
   },
+  "bExxpaX1": {
+    "name": "Lenna - Video Library Player",
+    "url": "https://testflight.apple.com/join/bExxpaX1"
+  },
   "lLLlgHpB": {
     "name": "Monal - XMPP Chat",
     "url": "https://testflight.apple.com/join/lLLlgHpB"
-  },
-  "3lIiz1eZ": {
-    "name": "Microsoft Excel",
-    "url": "https://testflight.apple.com/join/3lIiz1eZ"
   },
   "uDgoqfGS": {
     "name": "Microsoft OneNote",
@@ -574,10 +578,6 @@
   "fJBKUFNX": {
     "name": "VeSync",
     "url": "https://testflight.apple.com/join/fJBKUFNX"
-  },
-  "q6gm0qgr": {
-    "name": "VLC media player",
-    "url": "https://testflight.apple.com/join/q6gm0qgr"
   },
   "SKef9a7B": {
     "name": "Skeypr App",
